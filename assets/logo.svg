@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 790" width="940" height="790" role="img" aria-label="Тесто&amp;Точка — семейная пекарня">
+  <rect width="940" height="790" fill="#F4F0E8"/>
+
+  <!-- круг-ободок вокруг хлеба -->
+  <circle cx="470" cy="185" r="150" fill="none" stroke="#5B3A2E" stroke-width="6"/>
+
+  <!-- колос -->
+  <g fill="#A85F3E" stroke="#5B3A2E" stroke-width="4" stroke-linejoin="round">
+    <path d="M560 70 q34 -6 44 26 q-32 8 -44 -26 Z"/>
+    <path d="M548 104 q36 -4 44 28 q-33 6 -44 -28 Z"/>
+    <path d="M534 138 q36 -2 42 30 q-33 4 -42 -30 Z"/>
+    <path d="M520 172 q36 0 40 32 q-33 2 -40 -32 Z"/>
+    <path d="M574 46 q10 30 -12 50 q-16 -24 12 -50 Z"/>
+  </g>
+  <path d="M576 44 q-46 40 -70 118" fill="none" stroke="#5B3A2E" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- буханка -->
+  <ellipse cx="452" cy="196" rx="118" ry="84" transform="rotate(-8 452 196)" fill="#A85F3E" stroke="#5B3A2E" stroke-width="7"/>
+  <g stroke="#F4F0E8" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M392 168 q22 -20 44 -24"/>
+    <path d="M430 206 q24 -22 48 -26"/>
+    <path d="M388 214 q14 -12 28 -16"/>
+    <path d="M472 156 q14 -10 28 -12"/>
+  </g>
+  <path d="M364 244 q86 34 176 -6" fill="none" stroke="#5B3A2E" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+
+  <!-- название -->
+  <g font-family="Nunito, 'Trebuchet MS', Verdana, sans-serif" font-weight="800" fill="#5B3A2E" text-anchor="middle">
+    <text x="470" y="470" font-size="150" letter-spacing="2">Тесто</text>
+    <text x="450" y="610" font-size="150" letter-spacing="2">&amp; Точка</text>
+  </g>
+  <circle cx="757" cy="592" r="26" fill="#C4623F"/>
+
+  <!-- слоган -->
+  <text x="470" y="708" text-anchor="middle" font-family="Nunito, 'Trebuchet MS', Verdana, sans-serif"
+        font-weight="700" font-size="34" letter-spacing="4" fill="#A85F3E">
+    СЕМЕЙНАЯ ПЕКАРНЯ • ЗАКВАСКА • ЗАВТРАКИ
+  </text>
+</svg>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тесто&amp;Точка — семейная пекарня: хлеб на закваске, сезонная выпечка, уютные завтраки</title>
+  <meta name="description" content="Семейная пекарня «Тесто&Точка»: хлеб на живой закваске, сезонная выпечка и уютные завтраки. Сделайте предзаказ — куратор согласует удобное время получения.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <!-- ================= ШАПКА ================= -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="brand" data-sound="click">
+        <img src="assets/logo.svg" alt="Тесто&Точка — семейная пекарня" class="brand__logo">
+        <span class="brand__text">
+          <strong>Тесто&amp;Точка</strong>
+          <small>семейная пекарня · закваска · завтраки</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#about" class="nav__link" data-sound="hover">О пекарне</a>
+        <a href="#assortment" class="nav__link" data-sound="hover">Ассортимент</a>
+        <a href="#reviews" class="nav__link" data-sound="hover">Отзывы</a>
+        <a href="#how" class="nav__link" data-sound="hover">Как заказать</a>
+      </nav>
+
+      <div class="header__actions">
+        <button type="button" class="sound-toggle" id="soundToggle" aria-pressed="true" title="Включить/выключить звук">
+          <span class="sound-toggle__icon" id="soundIcon">🔊</span>
+          <span class="sound-toggle__label" id="soundLabel">Звук включён</span>
+        </button>
+        <button type="button" class="btn btn--primary js-open-modal" data-sound="click">
+          Сделать предзаказ
+        </button>
+        <button type="button" class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= ГЛАВНЫЙ ЭКРАН ================= -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow">Печём с 2013 года · маленькая семейная пекарня</p>
+          <h1 class="hero__title">Тёплый хлеб на закваске<br><span>каждое утро к вашему столу</span></h1>
+          <p class="hero__lead">
+            «Тесто&amp;Точка» — это печь, которая не спит: живая закваска,
+            сезонные ягоды и фрукты и завтраки, за которые хочется
+            приходить снова. Без ускорителей и сухих смесей — только время,
+            мука и терпение.
+          </p>
+
+          <ul class="hero__benefits">
+            <li class="benefit" data-sound="hover">
+              <span class="benefit__emoji">🌾</span>
+              <span><strong>Закваске 12 лет</strong><small>Хлеб ферментируется 16–20 часов</small></span>
+            </li>
+            <li class="benefit" data-sound="hover">
+              <span class="benefit__emoji">🍓</span>
+              <span><strong>Только сезон</strong><small>Витрина меняется вместе с природой</small></span>
+            </li>
+            <li class="benefit" data-sound="hover">
+              <span class="benefit__emoji">☕</span>
+              <span><strong>Завтраки до 15:00</strong><small>Сырники, гранола и свежий кофе</small></span>
+            </li>
+          </ul>
+
+          <div class="hero__cta">
+            <button type="button" class="btn btn--primary btn--lg js-open-modal" data-sound="click">
+              Сделать предзаказ
+            </button>
+            <a href="#assortment" class="btn btn--ghost btn--lg" data-sound="click">Посмотреть ассортимент</a>
+          </div>
+        </div>
+
+        <figure class="hero__media">
+          <img src="assets/hero.jpg"
+               alt="Утро в пекарне: хлеб на закваске, круассаны, кофе и сезонные тарты" loading="eager" width="1280" height="714">
+          <figcaption class="hero__badge">🔥 Печь не спит с 5:00</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= О ПЕКАРНЕ ================= -->
+    <section class="about" id="about">
+      <div class="container about__inner">
+        <div class="about__text">
+          <p class="eyebrow">Наша история</p>
+          <h2>Мы — семья, а пекарня — наш общий стол</h2>
+          <p>
+            Всё началось с одной банки закваски, которую мама принесла домой
+            в 2013 году. Сегодня нас зовут <strong>«Тесто&amp;Точка»</strong>,
+            потому что мы верим: у хорошего хлеба есть точка — момент,
+            когда корочка щёлкает, а мякиш пахнет орехом и мёдом.
+          </p>
+          <p>
+            Мы не гонимся за количеством. Тесто созревает столько, сколько
+            нужно, начинки приходят с ферм и ягодных полей, а рецепты
+            сезонной выпечки мы переписываем каждый месяц. Здесь пахнет
+            домашним утром — и так и должно быть в семейной пекарне.
+          </p>
+          <div class="about__stats">
+            <div class="stat"><strong>12</strong><span>лет живой закваске</span></div>
+            <div class="stat"><strong>6</strong><span>видов хлеба в основе</span></div>
+            <div class="stat"><strong>40+</strong><span>рецептов выпечки в год</span></div>
+          </div>
+        </div>
+        <aside class="about__card" data-sound="hover">
+          <p class="about__quote">«Хороший хлеб нельзя ускорить — его можно только подождать»</p>
+          <p class="about__author">— семья пекарей, «Тесто&amp;Точка»</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= АССОРТИМЕНТ ================= -->
+    <section class="cards" id="assortment">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Ассортимент</p>
+          <h2>Что мы печём для вас</h2>
+          <p class="section-head__sub">Четыре повода заглянуть к нам утром — или оформить предзаказ заранее.</p>
+        </header>
+
+        <div class="cards__grid">
+          <article class="card" data-sound="hover">
+            <div class="card__icon">🍞</div>
+            <h3>Хлеб на закваске</h3>
+            <p>Бородинский с кориандром, ремесленный пшеничный, ржаной «Тёмный» и чиабатта. Долгая ферментация — мягкий мякиш и корка, которая хрустит.</p>
+            <span class="card__price">от 240 ₽</span>
+            <button type="button" class="card__link js-open-modal" data-items="Хлеб на закваске" data-sound="click">Предзаказать →</button>
+          </article>
+
+          <article class="card" data-sound="hover">
+            <div class="card__icon">🥐</div>
+            <h3>Сезонная выпечка</h3>
+            <p>Слойки с вишней летом и тыквой осенью, тарты с ягодами, крем-брюле и бриоши. Витрина меняется вместе с сезоном.</p>
+            <span class="card__price">от 180 ₽</span>
+            <button type="button" class="card__link js-open-modal" data-items="Сезонная выпечка" data-sound="click">Предзаказать →</button>
+          </article>
+
+          <article class="card" data-sound="hover">
+            <div class="card__icon">🍳</div>
+            <h3>Уютные завтраки</h3>
+            <p>Сырники на сметане, тёплая гранола с ягодами, авокадо-тост на нашем хлебе и фильтр-кофе. Подаём с 8:00 до 15:00.</p>
+            <span class="card__price">от 320 ₽</span>
+            <button type="button" class="card__link js-open-modal" data-items="Уютные завтраки" data-sound="click">Предзаказать →</button>
+          </article>
+
+          <article class="card" data-sound="hover">
+            <div class="card__icon">🎁</div>
+            <h3>Наборы к дате</h3>
+            <p>Коробка хлеба и выпечки к завтраку в постель, к именинам или в подарок. Соберём под ваш повод и повяжем ленту.</p>
+            <span class="card__price">от 990 ₽</span>
+            <button type="button" class="card__link js-open-modal" data-items="Набор к дате" data-sound="click">Предзаказать →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= КАК ЗАКАЗАТЬ ================= -->
+    <section class="how" id="how">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Предзаказ</p>
+          <h2>Три тёплых шага</h2>
+        </header>
+        <ol class="how__steps">
+          <li class="step" data-sound="hover"><span class="step__num">1</span><h3>Оставляете заявку</h3><p>Заполняете короткую форму: что и на какую дату нужно. Контактные данные не нужны.</p></li>
+          <li class="step" data-sound="hover"><span class="step__num">2</span><h3>Куратор на связи</h3><p>Куратор «Тесто&amp;Точка» принимает заявку, уточняет детали и подтверждает время.</p></li>
+          <li class="step" data-sound="hover"><span class="step__num">3</span><h3>Забираете тёплым</h3><p>Приходите в назначенное окно — хлеб и выпечка будут свежими из печи.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= ОТЗЫВЫ ================= -->
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Отзывы гостей</p>
+          <h2>О нас говорят за общим столом</h2>
+        </header>
+
+        <div class="reviews__grid">
+          <figure class="review" data-sound="hover">
+            <div class="review__stars">★★★★★</div>
+            <blockquote>«Покупаю бородинский каждую субботу уже второй год. Корка хрустит, а середина мягкая — дома такого не повторить. Предзаказ делаю за минуту, забираю без очереди.»</blockquote>
+            <figcaption><strong>Марина К.</strong><span>постоянный гость, субботние завтраки</span></figcaption>
+          </figure>
+
+          <figure class="review" data-sound="hover">
+            <div class="review__stars">★★★★★</div>
+            <blockquote>«Заказывали набор выпечки и хлеб к годовщине. Куратор сам предложил добавь тарт с сезонными ягодами — гости были в восторге, всё исчезло за полчаса.»</blockquote>
+            <figcaption><strong>Игорь и Таня Д.</strong><span>семейное торжество, 24 гостя</span></figcaption>
+          </figure>
+
+          <figure class="review" data-sound="hover">
+            <div class="review__stars">★★★★★</div>
+            <blockquote>«Уютные завтраки стали нашей традицией: сырники, гранола и кофе по воскресеньям. Ребёнок просит „тот самый хлеб с мёдом“ — идём через весь район.»</blockquote>
+            <figcaption><strong>Аня и Лёша</strong><span>воскресные завтраки всей семьёй</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ФИНАЛЬНЫЙ ПРИЗЫВ ================= -->
+    <section class="cta">
+      <div class="container cta__inner">
+        <div>
+          <h2>Свежая выпечка заканчивается раньше 11:00</h2>
+          <p>Оформите предзаказ — и ваш хлеб будет ждать вас тёплым.</p>
+        </div>
+        <button type="button" class="btn btn--cream btn--lg js-open-modal" data-sound="click">Сделать предзаказ</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= ПОДВАЛ ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo.svg" alt="Тесто&Точка" class="footer__logo">
+        <p>Семейная пекарня: хлеб на закваске, сезонная выпечка и уютные завтраки.</p>
+      </div>
+
+      <nav class="footer__nav">
+        <a href="#about" data-sound="hover">О пекарне</a>
+        <a href="#assortment" data-sound="hover">Ассортимент</a>
+        <a href="#reviews" data-sound="hover">Отзывы</a>
+        <a href="#how" data-sound="hover">Как заказать</a>
+      </nav>
+
+      <div class="footer__notice">
+        <h3>Как передаются заявки</h3>
+        <p>
+          Мы не публикуем прямых контактов и не собираем личные данные гостей.
+          Все заявки на предзаказ поступают <strong>через куратора «Тесто&amp;Точка»</strong>:
+          он сверяет состав заказа, согласует дату и удобный способ связи.
+          Ни один заказ не передаётся напрямую третьим лицам.
+        </p>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 Тесто&amp;Точка. Печём с любовью.</span>
+      <span>Заявки принимает куратор пекарни</span>
+    </div>
+  </footer>
+
+  <!-- ================= МОДАЛЬНОЕ ОКНО ================= -->
+  <div class="modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop js-close-modal" data-sound="click"></div>
+    <div class="modal__dialog" role="document">
+      <button type="button" class="modal__close js-close-modal" aria-label="Закрыть" data-sound="click">✕</button>
+
+      <div class="modal__body" id="modalForm">
+        <p class="eyebrow">Предзаказ</p>
+        <h2 id="modalTitle">Сделать предзаказ</h2>
+        <p class="modal__lead">Заполните форму — заявку примет куратор и согласует детали. Прямые контакты не нужны.</p>
+
+        <form id="orderForm" novalidate>
+          <div class="field">
+            <label for="fName">Как к вам обращаться *</label>
+            <input type="text" id="fName" name="name" placeholder="Например, Анна" autocomplete="name">
+            <span class="field__error" data-error-for="name"></span>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="fDate">Дата получения *</label>
+              <input type="date" id="fDate" name="date">
+              <span class="field__error" data-error-for="date"></span>
+            </div>
+            <div class="field">
+              <label for="fItems">Что интересует</label>
+              <select id="fItems" name="items">
+                <option>Хлеб на закваске</option>
+                <option>Сезонная выпечка</option>
+                <option>Уютные завтраки</option>
+                <option>Набор к дате</option>
+                <option>Пока не решил(а)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="fComment">Комментарий</label>
+            <textarea id="fComment" name="comment" rows="3" placeholder="Пожелания к составу, количеству или времени"></textarea>
+          </div>
+
+          <p class="modal__privacy">🔒 Мы не просим телефон или e-mail: заявку примет куратор и предложит удобный способ связи.</p>
+
+          <button type="submit" class="btn btn--primary btn--lg btn--block" id="submitBtn" data-sound="click">
+            Отправить заявку куратору
+          </button>
+        </form>
+      </div>
+
+      <div class="modal__body modal__success" id="modalSuccess" hidden>
+        <div class="success__emoji">🥐</div>
+        <h2>Заявка у куратора!</h2>
+        <p id="successText">Спасибо! Куратор «Тесто&amp;Точка» согласует детали и подтвердит предзаказ.</p>
+        <button type="button" class="btn btn--primary btn--lg js-close-modal" data-sound="click">Отлично</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- кнопка звука для мобильных дублируется в шапке -->
+  <script src="js/main.js"></script>
+</body>
+</html>
