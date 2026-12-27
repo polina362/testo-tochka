@@ -142,7 +142,7 @@ p  { margin: 0 0 1em; }
 
 .nav {
   display: flex;
-  gap: 1.4rem;
+  gap: 1.2rem;
   margin-left: auto;
 }
 .nav__link {
@@ -150,6 +150,8 @@ p  { margin: 0 0 1em; }
   color: var(--brown);
   text-decoration: none;
   font-weight: 700;
+  font-size: .92rem;      /* компактнее — «О пекарне» в одну строчку */
+  white-space: nowrap;    /* без переноса на вторую строку */
   padding: .3rem 0;
 }
 .nav__link::after {
@@ -165,25 +167,55 @@ p  { margin: 0 0 1em; }
 
 .header__actions { display: flex; align-items: center; gap: .7rem; }
 
-/* Кнопка звука */
+/* Кнопка звука — только иконка, фирменные цвета, плоский 2D-стиль */
 .sound-toggle {
   display: inline-flex;
   align-items: center;
-  gap: .45rem;
-  background: var(--white);
-  border: 2px solid var(--sand);
-  border-radius: 999px;
-  padding: .5rem .85rem;
+  justify-content: center;
+  width: 40px;                      /* круглая иконка вместо кнопки с текстом */
+  height: 40px;
+  padding: 0;
+  background: var(--terracotta-text);          /* терракотовая заливка */
+  border: 2px solid var(--terracotta-text);    /* рамка в цвет заливки — плоско */
+  border-radius: 50%;
   font-family: var(--font);
-  font-weight: 700;
-  font-size: .85rem;
-  color: var(--brown);
+  color: var(--cream-2);                       /* кремовая иконка на терракоте */
+  box-shadow: none;                            /* без 3D: никаких теней */
   cursor: pointer;
-  transition: border-color .18s ease, transform .18s ease;
+  flex-shrink: 0;                              /* не сжимается в ряду шапки */
+  transition: background .18s ease, border-color .18s ease, color .18s ease;
 }
-.sound-toggle:hover { border-color: var(--terracotta-soft); transform: translateY(-1px); }
-.sound-toggle[aria-pressed="false"] { opacity: .72; }
-.sound-toggle__icon { font-size: 1rem; line-height: 1; }
+.sound-toggle:hover {
+  background: var(--terracotta-dark);
+  border-color: var(--terracotta-dark);
+  transform: none;                             /* без «подъёма» — остаёмся 2D */
+}
+.sound-toggle:active { background: var(--terracotta); border-color: var(--terracotta); }
+
+/* состояние «звук выключен» — плоский контурный вариант */
+.sound-toggle[aria-pressed="false"] {
+  background: transparent;
+  border-color: var(--terracotta-text);
+  color: var(--terracotta-text);
+}
+.sound-toggle[aria-pressed="false"]:hover {
+  background: rgba(196, 98, 63, .10);
+  border-color: var(--terracotta-dark);
+  color: var(--terracotta-dark);
+}
+
+/* SVG-иконка динамика: плоская, в цвете кнопки (currentColor) */
+.sound-toggle__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+}
+.sound-toggle__icon svg {
+  width: 21px;
+  height: 21px;
+  display: block;
+}
 
 /* Бургер */
 .burger {
@@ -601,8 +633,7 @@ p  { margin: 0 0 1em; }
   .container { width: min(1180px, 100% - 1.5rem); }
 
   .brand__text { display: none; }   /* на телефоне говорит сам логотип */
-  .sound-toggle__label { display: none; }
-  .sound-toggle { padding: .5rem .65rem; }
+  .sound-toggle { width: 36px; height: 36px; }
   .header__actions { margin-left: auto; gap: .5rem; }
   .header__actions .btn--primary { padding: .55rem .9rem; font-size: .88rem; }
 

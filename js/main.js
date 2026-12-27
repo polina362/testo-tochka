@@ -50,14 +50,27 @@
      ---------------------------------------------------- */
   const soundToggle = document.getElementById('soundToggle');
   const soundIcon = document.getElementById('soundIcon');
-  const soundLabel = document.getElementById('soundLabel');
+
+  /* иконки динамика: со звуковыми волнами / с крестиком (в цвете кнопки) */
+  const ICON_ON =
+    '<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" focusable="false">' +
+    '<path fill="currentColor" d="M4 9h3.4L13 4.6v14.8L7.4 15H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1Z"/>' +
+    '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M15.8 9.2c1.1 1 1.1 4.6 0 5.6"/>' +
+    '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M18.4 7.1c2.2 1.9 2.2 7.9 0 9.8"/>' +
+    '</svg>';
+  const ICON_OFF =
+    '<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" focusable="false">' +
+    '<path fill="currentColor" d="M4 9h3.4L13 4.6v14.8L7.4 15H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1Z"/>' +
+    '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M16 9.5l5 5"/>' +
+    '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M21 9.5l-5 5"/>' +
+    '</svg>';
 
   function renderSoundState() {
     if (!soundToggle) return;
     soundToggle.setAttribute('aria-pressed', String(soundOn));
-    soundIcon.textContent = soundOn ? '🔊' : '🔇';
-    soundLabel.textContent = soundOn ? 'Звук включён' : 'Звук выключен';
+    soundIcon.innerHTML = soundOn ? ICON_ON : ICON_OFF;
     soundToggle.title = soundOn ? 'Выключить звук' : 'Включить звук';
+    soundToggle.setAttribute('aria-label', soundToggle.title);
   }
 
   if (soundToggle) {
