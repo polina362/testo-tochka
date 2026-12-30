@@ -353,7 +353,7 @@ p  { margin: 0 0 1em; }
 }
 .cards__grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.2rem;
 }
 .card {
@@ -460,6 +460,30 @@ p  { margin: 0 0 1em; }
 .review figcaption { display: flex; flex-direction: column; border-top: 1px solid var(--sand); padding-top: .8rem; }
 .review figcaption strong { color: var(--terracotta-text); }
 .review figcaption span { font-size: .85rem; color: var(--brown-soft); }
+
+/* --- Пустые отзывы: места зарезервированы, чтобы вёрстка не «съезжала» --- */
+.review { min-height: 300px; }
+.review__stars { min-height: 1.6em; }
+.review blockquote { min-height: 7.5em; }
+.review figcaption strong,
+.review figcaption span { min-height: 1.4em; }
+
+/* Подсказки для администратора: видны, только пока поля пустые,
+   и исчезают сами, как только впишете настоящий текст */
+.review__stars:empty::before { content: "★★★★★"; opacity: .22; }
+.review blockquote:empty::before {
+  content: "Текст отзыва появится здесь";
+  font-style: italic;
+  color: var(--brown-soft);
+  opacity: .7;
+}
+.review figcaption strong:empty::before {
+  content: "Имя гостя";
+  font-weight: 600;
+  color: var(--brown-soft);
+  opacity: .7;
+}
+.review figcaption span:empty::before { content: "повод и контекст"; opacity: .7; }
 
 /* ---------------- Финальный призыв ---------------- */
 .cta { padding: clamp(2.5rem, 6vw, 4.5rem) 0; }
